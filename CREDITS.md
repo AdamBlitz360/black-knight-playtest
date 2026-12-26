@@ -24,10 +24,11 @@ CC BY assets **must** be credited. CC0 assets need no credit but are listed as t
 | Troll Cave (the Cave Troll, elite) | Vasian-Digital3D | CC BY 4.0 | https://sketchfab.com/3d-models/16eabe8c1e244bc99d87c181a907c58f |
 | Werewolf Final (the Werewolf, elite) | ZionE | CC BY 4.0 | https://sketchfab.com/3d-models/2b89eb50883d4f5287b732f697d2d0ca |
 | Orc Barbarian (the orcs and the Orc Warlord; converted to glTF, colours restored, axe only). Base mesh from "Base Human Models low poly" (https://opengameart.org/content/base-human-models-low-poly); face based on a MakeHuman model | umask007 | CC BY 3.0 | https://opengameart.org/content/orc-barbarian |
-| Modular RPG Characters (the brigands: body, outfits, animations) | System G6 (Qoma) | CC0 | https://opengameart.org/content/modular-rpg-characters |
+| Modular RPG Characters (the brigands, Merlin and Ailill: body, outfits, animations) | System G6 (Qoma) | CC0 | https://opengameart.org/content/modular-rpg-characters |
 | low-poly PSX Style Medieval Soldier [Rigged + Animated] (the deserter) | mujtaba-io | CC0 | https://opengameart.org/node/168063 |
 | Retro Medieval Kit (barrels, crates, fences) | Kenney | CC0 | https://kenney.nl |
 | Textures: mud_forest, mossy_stone_wall, mossy_rock, mossy_cobblestone, bark_willow, dark_rock, rock_wall_08, weathered_planks, worn_planks, thatch_roof_angled, castle_wall_slates, medieval_blocks_02, old_stone_wall, stone_wall_04, roof_slates_02, worn_mossy_plasterwall, church_bricks_03, castle_brick_07, leafy_grass, stony_dirt_path, weathered_peeling_timber | Poly Haven | CC0 | https://polyhaven.com |
+| Models: Fern 02, Shrub 03, Shrub Sorrel 01, Nettle Plant, Weed Plant 02, Periwinkle Plant, Tree Stump 01, Dead Tree Trunk, Dry Branches Medium 01, Rock 07, Rock Moss Set 01, Rock Moss Set 02, Gothic Statue, Marble Bust 01, Horse Statue 01, Wine Barrel 01, Wooden Bucket 01, Wooden Crate 01, Wooden Lantern 01, Spinning Wheel 01 (made smaller for the game) | Poly Haven | CC0 | https://polyhaven.com/models |
 | Sounds: Impact Sounds, RPG Audio (footsteps, impacts, creaks, cloth, coins) | Kenney | CC0 | https://kenney.nl |
 | Sounds: 80 CC0 creature SFX | rubberduck | CC0 | https://opengameart.org/content/80-cc0-creature-sfx |
 | Sounds: Battle Sound Effects (sword swishes) | Ogrebane | CC0 | https://opengameart.org/content/battle-sound-effects |
